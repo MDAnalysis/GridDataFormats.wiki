@@ -33,6 +33,6 @@ Discuss all issues related to a PR in the comments to the PR.
 * Packages are published from the tagged (pip package, conda package, tar balls on GitHub, zenodo).
   * pip: see above with `twine`
   * source tarballs on GitHub: automatic with tags (just add some text)
-  * conda: update meta.yml and then do magic (ask @kain88-de)
+  * conda: update `meta.yml` and follow instructions in [MAINTAINER.md](https://github.com/MDAnalysis/GridDataFormats/blob/master/MAINTAINER.md)
   * zenodo tarballs and DOIs are automatically minted
 * Docs are managed on mdanalysis.org (only master) and ReadTheDocs (releases and latest) and automatically update.
