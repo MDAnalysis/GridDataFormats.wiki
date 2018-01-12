@@ -35,4 +35,4 @@ Discuss all issues related to a PR in the comments to the PR.
   * source tarballs on GitHub: automatic with tags (just add some text)
   * conda: update `meta.yml` and follow instructions in [MAINTAINER.md](https://github.com/MDAnalysis/GridDataFormats/blob/master/MAINTAINER.md)
   * zenodo tarballs and DOIs are automatically minted
-* Docs are managed on mdanalysis.org (only master) and ReadTheDocs (releases and latest) and automatically update.
+* Docs are managed on mdanalysis.org (only the latest develop) and ReadTheDocs (releases and latest) and automatically update.
