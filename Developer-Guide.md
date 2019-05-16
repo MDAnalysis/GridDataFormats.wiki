@@ -30,6 +30,7 @@ Discuss all issues related to a PR in the comments to the PR.
     2. `python setup.py sdist bdist_wheel`
     3. `twine upload dist/*`
 
+* Instead of `dist/*` I typically only selectively upload the latest release.
 * Note: the tags need to be pushed to GitHub with `git push --tags`. (You can add text to the [releases on GitHub](https://github.com/MDAnalysis/GridDataFormats/releases).) 
 * Packages are published from the tagged (pip package, conda package, tar balls on GitHub, zenodo).
   * pip: see above with `twine`
