@@ -28,6 +28,7 @@ Discuss all issues related to a PR in the comments to the PR.
     1. `git tag <major>.<minor>.<patch>`  
     2. `git push --tags`  
     2. `python setup.py sdist bdist_wheel`
+    3. `twine check dist/*`
     3. `twine upload dist/*`
 
 * Instead of `dist/*` I typically only selectively upload the latest release.
