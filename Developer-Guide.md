@@ -34,7 +34,7 @@ Discuss all issues related to a PR in the comments to the PR.
 
     1. `pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple GridDataFormats=="version number"`
     2. `pip install pytest`
-    3. pytest --pyargs gridData
+    3. `pytest --pyargs gridData`
 
 * After this, do a Github release and this will automatically trigger the `deploy` action to deploy the tarball and wheel to the standard pypi repository.
 * Packages are published from the tagged release (pip package, conda package, tar balls on GitHub, zenodo).
