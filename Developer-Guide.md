@@ -27,15 +27,18 @@ Discuss all issues related to a PR in the comments to the PR.
 
     1. `git tag <major>.<minor>.<patch>`  
     2. `git push --tags`  
-    2. `python setup.py sdist bdist_wheel`
-    3. `twine check dist/*`
-    3. `twine upload dist/*`
 
-* Instead of `dist/*` I typically only selectively upload the latest release.
-* Note: the tags need to be pushed to GitHub with `git push --tags`. (You can add text to the [releases on GitHub](https://github.com/MDAnalysis/GridDataFormats/releases).) 
-* Packages are published from the tagged (pip package, conda package, tar balls on GitHub, zenodo).
-  * pip: see above with `twine`
-  * source tarballs on GitHub: create a release from the tag (just add some text)
+* Note: the tags need to be pushed to GitHub with `git push --tags`. (You can add text to the [releases on GitHub](https://github.com/MDAnalysis/GridDataFormats/releases).)
+* This will automatically trigger a github action (named 'deploy') to using pypa's `build` tool to create a tarball & pure Python wheel and upload it to https://test.pypi.org/project/GridDataFormats
+* Once uploaded to testpypi, please check locally that the testpypi build is working as intended. In a clean environment do:
+
+    1. `pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple GridDataFormats=="version number"
+    2. `pip install pytest`
+    3. pytest --pyargs gridData
+
+* After this, do a Github release and this will automatically trigger the `deploy` action to deploy the tarball and wheel to the standard pypi repository.
+* Packages are published from the tagged release (pip package, conda package, tar balls on GitHub, zenodo).
+  * pip and source tarballs on github: on publication of a Github release from the tag (just add some text)
   * conda: follow instructions in [MAINTAINER.md](https://github.com/MDAnalysis/GridDataFormats/blob/master/MAINTAINER.md)
   * zenodo tarballs and DOIs are automatically minted
 * Docs are managed on mdanalysis.org (only the latest develop) and ReadTheDocs (releases and latest) and automatically update.
