@@ -32,7 +32,7 @@ Discuss all issues related to a PR in the comments to the PR.
 * This will automatically trigger a github action (named 'deploy') to using pypa's `build` tool to create a tarball & pure Python wheel and upload it to https://test.pypi.org/project/GridDataFormats
 * Once uploaded to testpypi, please check locally that the testpypi build is working as intended. In a clean environment do:
 
-    1. `pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple GridDataFormats=="version number"
+    1. `pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple GridDataFormats=="version number"`
     2. `pip install pytest`
     3. pytest --pyargs gridData
 
